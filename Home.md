@@ -5,8 +5,8 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 * Environment: Python3, Jupyter Notebook, Anaconda, Mac OS Catalina 10.15.x
 
 # 0. Introduction to Deep Learning
-* 1-4 Program Introduction  //  Day 1
-* 5-7 Managing Environment  //  Day 2
+* 1-4 Program Introduction // Day 1
+* 5-7 Managing Environment // Day 2
      * Example: Style Transfer, DeepTraffic, Flappy Bird
 # 1 Matrix Math and NumPy Refresher 
  1. Data Dimensions
@@ -14,7 +14,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  3. Element-wise Matrix Operations
  4. Element-wise Operations in NumPy   
  5. Matrix Multiplication  
- 6. NumPy Matrix Multiplication   //  Day 3
+ 6. NumPy Matrix Multiplication  // Day 3
  7. Matrix Transposes
  8. Transposes in NumPy 
 
@@ -22,12 +22,12 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 ## 1 Introduction to Neural Networks
  1. Classification Problems
  2. Linear Boundaries
- 3. Higher Dimensions  //  Day 4
+ 3. Higher Dimensions // Day 4
  4. Perceptrons
  5. Why "Neural Networks"?
  6. Perceptrons as Logical Operators
  7. Perceptron Trick
- 8. Perceptron Algorithm  //  Day 5
+ 8. Perceptron Algorithm // Day 5
  9. Non-Linear Regions
  10. Error Functions
  11. Log-loss Error Function
