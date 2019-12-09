@@ -56,7 +56,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  2. Gradient Descent
  3. Gradient Descent: The Math `Day 8` 
  4. Gradient Descent: The Code
- 5. Implementing Gradient Descent `Day 9`
+ 5. Implementing Gradient Descent `Day 9``Day 10`
  6. Multilayer Perceptrons
  7. Backpropagation
  8. Implementing Backpropagation
