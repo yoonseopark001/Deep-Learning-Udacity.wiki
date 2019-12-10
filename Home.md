@@ -62,23 +62,21 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  8. Implementing Backpropagation `Day 11`
  9. Further Reading
 
-### 3. Introduction to Neural Networks
- 1. Instructor
- 2. Training Optimization
- 3. Testing
- 4. Overfitting and Underfitting
- 5. Early Stopping `Day 12`
- 6. Regularization
- 7. Regularization 2
- 8. Dropout
- 9. Local Minima
- 10. Random Restart
- 11. Vanishing Gradient
- 12. Other Activation Functions
- 13. Batch vs Stochastic Gradient Descent
- 14. Learning Rate Decay
- 15. Momentum
- 16. Error Functions Around the World
+### 3. Training Neural Networks
+ 1. Training Optimization
+ 2. Testing
+ 3. Overfitting and Underfitting
+ 4. Early Stopping `Day 12`
+ 5. Regularization
+ 6. Dropout
+ 7. Local Minima
+ 8. Random Restart
+ 9. Vanishing Gradient
+ 10. Other Activation Functions
+ 11. Batch vs Stochastic Gradient Descent
+ 12. Learning Rate Decay
+ 13. Momentum
+ 14. Error Functions Around the World
 
 
 * Book: Grokking Deep Learning by Andrew Trask
