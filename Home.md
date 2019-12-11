@@ -8,6 +8,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 * 1-4. Program Introduction `Day 1`
 * 5-7. Managing Environment `Day 2`
      * Examples: Style Transfer, DeepTraffic, Flappy Bird
+
 ## 1. Matrix Math and NumPy Refresher 
  1. Data Dimensions
  2. Data in NumPy 
@@ -78,7 +79,8 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  13. Momentum
  14. Error Functions around the World 
 
-### 4. GPU Workspaces `Day 13`
+### 4. GPU Workspaces 
+     * GPU Workspaces `Day 13`
 
 ### Project: Predicting Bike-Sharing Pattern
 
