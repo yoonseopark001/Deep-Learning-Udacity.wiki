@@ -80,7 +80,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  14. Error Functions around the World 
 
 ### 4. GPU Workspaces 
-     * GPU Workspaces `Day 13`
+* GPU Workspaces `Day 13`
 
 ### Project: Predicting Bike-Sharing Pattern
 
