@@ -76,8 +76,11 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  11. Batch vs Stochastic Gradient Descent
  12. Learning Rate Decay
  13. Momentum
- 14. Error Functions Around the World `Day 13`
+ 14. Error Functions around the World 
 
+### 4. GPU Workspaces `Day 13`
+
+### Project: Predicting Bike-Sharing Pattern
 
 * Book: Grokking Deep Learning by Andrew Trask
 * [Practice and exercises](https://github.com/udacity/deep-learning-v2-pytorch)
