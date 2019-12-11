@@ -76,7 +76,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  11. Batch vs Stochastic Gradient Descent
  12. Learning Rate Decay
  13. Momentum
- 14. Error Functions Around the World
+ 14. Error Functions Around the World `Day 13`
 
 
 * Book: Grokking Deep Learning by Andrew Trask
