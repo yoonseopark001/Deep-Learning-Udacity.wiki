@@ -82,9 +82,27 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 ### 4. GPU Workspaces 
 * GPU Workspaces `Day 13`
 
-### Project: Predicting Bike-Sharing Pattern
+### 5. Project 1: Predicting Bike-Sharing Pattern
 `Day 14`  
 [Bike Sharing Dataset - UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset)
+
+### 6. Sentiment Analysis
+ 1. Framing the Problem
+ 2. Mini Project 1
+ 3. Transforming Text into Numbers
+ 4. Mini Project 2
+ 5. Building a Neural Network
+ 6. Mini Project 3
+ 7. Better Weight Initialization Strategy
+ 8. Understanding Neural Noise
+ 9. Mini Project 4
+ 10. Understanding Inefficiencies in our Network
+ 11. Mini Project 5
+ 12. Further Noise Reduction
+ 13. Mini Project 6
+ 14. Analysis: What's Going on in the Weights?
+
+
 
 Reading Materials
 * [A Visual and Interactive Guide to the Basics of Neural Networks](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)  
