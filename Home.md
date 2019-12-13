@@ -83,7 +83,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 * GPU Workspaces `Day 13`
 
 ### Project: Predicting Bike-Sharing Pattern
-`Day 14`
+`Day 14`  
 [A Visual and Interactive Guide to the Basics of Neural Networks](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)  
 [Back-propagation](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/backpropagation.html)  
 [Back-propagation Example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)  
