@@ -84,6 +84,15 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 
 ### Project: Predicting Bike-Sharing Pattern
 `Day 14`
+[A Visual and Interactive Guide to the Basics of Neural Networks](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
+[Back-propagation](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/backpropagation.html)
+[Back-propagation Example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)
+[How to choose the number of epochs in Neuron Network](https://kheangseng.wordpress.com/2010/09/02/how-to-choose-the-number-of-epochs-in-neuron-network/)
+[Discussion on the number of epochs](https://www.researchgate.net/post/How_does_one_choose_optimal_number_of_epochs)
+[the Bias-Variance Trade-off](http://scott.fortmann-roe.com/docs/BiasVariance.html)
+[Model Optimization](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/model_optimization.html)
+[CS231n Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/neural-networks-3/)
+[Hyperparameter optimization for Neural Networks](http://neupy.com/2016/12/17/hyperparameter_optimization_for_neural_networks.html)
 
 * Book: Grokking Deep Learning by Andrew Trask
 * [Practice and exercises](https://github.com/udacity/deep-learning-v2-pytorch)
