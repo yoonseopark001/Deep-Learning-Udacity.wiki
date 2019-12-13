@@ -83,6 +83,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 * GPU Workspaces `Day 13`
 
 ### Project: Predicting Bike-Sharing Pattern
+`Day 14`
 
 * Book: Grokking Deep Learning by Andrew Trask
 * [Practice and exercises](https://github.com/udacity/deep-learning-v2-pytorch)
