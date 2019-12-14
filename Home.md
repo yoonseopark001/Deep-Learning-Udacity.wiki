@@ -87,7 +87,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 [Bike Sharing Dataset - UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Bike+Sharing+Dataset)
 
 ### 6. Sentiment Analysis
- 1. Framing the Problem
+ 1. Framing the Problem `Day 15`
  2. Mini Project 1
  3. Transforming Text into Numbers
  4. Mini Project 2
