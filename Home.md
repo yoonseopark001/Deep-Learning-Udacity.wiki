@@ -88,9 +88,9 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
 
 ### 6. Sentiment Analysis
  1. Framing the Problem `Day 15`
- 2. Mini Project 1 `Day16`
+ 2. Mini Project 1 `Day 16`
  3. Transforming Text into Numbers
- 4. Mini Project 2
+ 4. Mini Project 2 `Day 17`
  5. Building a Neural Network
  6. Mini Project 3
  7. Better Weight Initialization Strategy
