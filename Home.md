@@ -100,7 +100,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  11. Mini Project 5
  12. Further Noise Reduction
  13. Mini Project 6
- 14. Analysis: What's Going on in the Weights?
+ 14. Analysis: What's Going on in the Weights? `Day 18-20`  
 
 
 
