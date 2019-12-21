@@ -102,7 +102,7 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  13. Mini Project 6
  14. Analysis: What's Going on in the Weights? `Day 18-20`  
 
-
+## 7. Deep Learning with PyTorch
 
 Reading Materials
 * [A Visual and Interactive Guide to the Basics of Neural Networks](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)  
