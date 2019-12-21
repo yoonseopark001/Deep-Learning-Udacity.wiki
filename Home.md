@@ -103,6 +103,32 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  14. Analysis: What's Going on in the Weights? `Day 18-20`  
 
 ## 7. Deep Learning with PyTorch
+ 1. Welcome!
+ 2. Pre-Notebook
+ 3. Notebook Workspace
+ 4. Single layer neural networks
+ 5. Single layer neural networks solution
+ 6. Networks Using Matrix Multiplication
+ 7. Multilayer Networks Solution
+ 8. Neural Networks in PyTorch
+ 9. Neural Networks Solution
+ 10. Implementing Softmax Solution
+ 11. Network Architectures in PyTorch
+ 12. Network Architectures Solution
+ 13. Training a Network Solution
+ 14. Classifying Fashion-MNIST
+ 15. Fashion-MNIST Solution
+ 16. Inference and Validation
+ 17. Validation Solution
+ 18. Dropout Solution
+ 19. Saving and Loading Models
+ 20. Loading Image Data
+ 21. Loading Image Data Solution
+ 22. Pre-Notebook with GPU
+ 23. Notebook Workspace w/ GPU
+ 24. Transfer Learning
+ 25. Transfer Learning Solution
+ 26. Tips, Tricks, and Other Notes
 
 Reading Materials
 * [A Visual and Interactive Guide to the Basics of Neural Networks](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)  
