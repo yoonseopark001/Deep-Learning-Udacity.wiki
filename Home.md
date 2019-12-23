@@ -106,10 +106,10 @@ This layouts the main topics of Deep Learning Nanodegree at Udacity.
  1. Welcome!
  2. Pre-Notebook
  3. Notebook Workspace
- 4. Single layer neural networks
- 5. Single layer neural networks solution
+ 4. Single layer neural networks `Day 21`  
+ 5. Single layer neural networks solution 
  6. Networks Using Matrix Multiplication
- 7. Multilayer Networks Solution
+ 7. Multilayer Networks Solution `Day 22`   
  8. Neural Networks in PyTorch
  9. Neural Networks Solution
  10. Implementing Softmax Solution
